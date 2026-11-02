@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Lotus Ledger</string>
+
+    <string name="total_title">Total spent in %1$s</string>
+    <string name="category_title">Spending by category</string>
+    <string name="recent_title">Recent expenses</string>
+
+    <string name="empty_message">No expenses yet</string>
+    <string name="empty_hint">Tap + to add a sample expense</string>
+
+    <string name="add_expense">Add expense</string>
+    <string name="delete_expense">Delete expense</string>
+    <string name="expense_deleted">Expense deleted</string>
+    <string name="undo">Undo</string>
+
+    <string name="date_and_remark">%1$s · %2$s</string>
+
+    <string name="cat_food">Food</string>
+    <string name="cat_transport">Transport</string>
+    <string name="cat_shopping">Shopping</string>
+    <string name="cat_bills">Bills</string>
+    <string name="cat_fun">Fun</string>
+    <string name="cat_study">Study</string>
+</resources>

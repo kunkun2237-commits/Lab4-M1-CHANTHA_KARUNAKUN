@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">សៀវភៅចំណាយឈូក</string>
+
+    <string name="total_title">ចំណាយសរុបក្នុង %1$s</string>
+    <string name="category_title">ចំណាយតាមប្រភេទ</string>
+    <string name="recent_title">ចំណាយថ្មីៗ</string>
+
+    <string name="empty_message">មិនទាន់មានការចំណាយនៅឡើយទេ</string>
+    <string name="empty_hint">ចុចប៊ូតុង + ដើម្បីបន្ថែមការចំណាយគំរូ</string>
+
+    <string name="add_expense">បន្ថែមការចំណាយ</string>
+    <string name="delete_expense">លុបការចំណាយ</string>
+    <string name="expense_deleted">បានលុបការចំណាយ</string>
+    <string name="undo">ត្រឡប់វិញ</string>
+
+    <string name="date_and_remark">%1$s · %2$s</string>
+
+    <string name="cat_food">អាហារ</string>
+    <string name="cat_transport">ការធ្វើដំណើរ</string>
+    <string name="cat_shopping">ទិញឥវ៉ាន់</string>
+    <string name="cat_bills">វិក្កយបត្រ</string>
+    <string name="cat_fun">កម្សាន្ត</string>
+    <string name="cat_study">ការសិក្សា</string>
+</resources>
